@@ -1,0 +1,105 @@
+{
+  "version": 1,
+  "name": "기본",
+  "buttons": {
+    "L1": {
+      "type": "key",
+      "scan": 2,
+      "ext": false,
+      "label": "1"
+    },
+    "L2": {
+      "type": "key",
+      "scan": 30,
+      "ext": false,
+      "label": "A"
+    },
+    "L3": {
+      "type": "key",
+      "scan": 31,
+      "ext": false,
+      "label": "S"
+    },
+    "R1": {
+      "type": "mouse",
+      "button": "left"
+    },
+    "R2": {
+      "type": "mouse",
+      "button": "right"
+    },
+    "R3": {
+      "type": "key",
+      "scan": 3,
+      "ext": false,
+      "label": "2"
+    },
+    "LSIDE": {
+      "type": "key",
+      "scan": 75,
+      "ext": true,
+      "label": "Left"
+    },
+    "RSIDE": {
+      "type": "key",
+      "scan": 77,
+      "ext": true,
+      "label": "Right"
+    },
+    "LMENU": {
+      "type": "key",
+      "scan": 72,
+      "ext": true,
+      "label": "Up"
+    },
+    "RMENU": {
+      "type": "key",
+      "scan": 80,
+      "ext": true,
+      "label": "Down"
+    },
+    "TEST": {
+      "type": "key",
+      "scan": 28,
+      "ext": false,
+      "label": "Return"
+    },
+    "SERVICE": {
+      "type": "key",
+      "vk": 27,
+      "scan": 1,
+      "ext": false,
+      "label": "Esc"
+    }
+  },
+  "lever": {
+    "enabled": true,
+    "left": 249,
+    "right": -250,
+    "end_margin": 3,
+    "deadband": 20,
+    "smoothing": false,
+    "smooth_min_cutoff": 2.0,
+    "smooth_beta": 0.02
+  },
+  "cursor": {
+    "x_left": 765,
+    "x_right": 3209,
+    "y_mode": "line",
+    "y_fixed": 2008,
+    "y_left": 2008,
+    "y_right": 59,
+    "method": "sendinput"
+  },
+  "activation": {
+    "process": ""
+  },
+  "toggle": {
+    "hotkey": "Ctrl+Alt+F12",
+    "combo": [
+      "TEST",
+      "SERVICE"
+    ],
+    "combo_hold_ms": 1000
+  }
+}
